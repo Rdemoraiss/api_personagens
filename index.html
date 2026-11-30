@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscador de Personagens - Rick and Morty</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Buscador de Personagens</h1>
+    <p>Dados da The Rick and Morty API</p>
+  </header>
+
+  <main>
+    <form id="formulario">
+      <input type="text" id="nome" placeholder="Digite um nome (ex: Morty)" aria-label="Nome do personagem">
+      <select id="status" aria-label="Status">
+        <option value="">Todos os status</option>
+        <option value="alive">Vivo</option>
+        <option value="dead">Morto</option>
+        <option value="unknown">Desconhecido</option>
+      </select>
+      <button type="submit">Buscar</button>
+    </form>
+
+    <p id="mensagem" role="status"></p>
+
+    <section id="lista"></section>
+
+    <nav>
+      <button id="anterior" disabled>Anterior</button>
+      <span id="pagina"></span>
+      <button id="proxima" disabled>Próxima</button>
+    </nav>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
